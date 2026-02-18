@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CareConnect • Form</title>
+  <link rel="stylesheet" href="rishabh.css" />
+</head>
+<body>
+
+  <header class="top">
+    <div class="brand">
+      <div class="logo">+</div>
+      <div>
+        <h1>CareConnect</h1>
+        <p>Patient Support • Volunteers • Contact</p>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a class="active" href="form.html">Form</a>
+      <a href="ai-faq.html">AI / FAQ</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <div class="card-head">
+        <h2>Registration / Contact Form</h2>
+        <p class="muted">Fill details and our team will reach out.</p>
+      </div>
+
+      <form class="form" action="#" method="post">
+        <div class="grid2">
+          <div class="field">
+            <label for="name">Full Name</label>
+            <input id="name" name="name" type="text" placeholder="e.g., Rishabh Bhardwaj" required />
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone Number</label>
+            <input id="phone" name="phone" type="tel" placeholder="e.g., +91 9XXXXXXXXX" required />
+          </div>
+
+          <div class="field">
+            <label for="email">Email (optional)</label>
+            <input id="email" name="email" type="email" placeholder="e.g., you@gmail.com" />
+          </div>
+
+          <div class="field">
+            <label for="role">Registering as</label>
+            <select id="role" name="role" required>
+              <option value="" disabled selected>Select one</option>
+              <option>Patient Support</option>
+              <option>Volunteer</option>
+              <option>General Contact</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid2">
+          <div class="field">
+            <label for="city">City</label>
+            <input id="city" name="city" type="text" placeholder="e.g., Delhi" required />
+          </div>
+
+          <div class="field">
+            <label for="urgency">Urgency</label>
+            <select id="urgency" name="urgency" required>
+              <option value="" disabled selected>Select</option>
+              <option>Low</option>
+              <option>Medium</option>
+              <option>High</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="message">Message / Need</label>
+          <textarea id="message" name="message" rows="4" placeholder="Write your request or how you want to help..." required></textarea>
+        </div>
+
+        <div class="agree">
+          <input id="consent" type="checkbox" required />
+          <label for="consent">I agree to be contacted regarding this request.</label>
+        </div>
+
+        <div class="cta">
+          <button class="btn" type="submit">Submit</button>
+          <a class="btn ghost" href="ai-faq.html">See AI Preview</a>
+         <form class="form" action="success.html" method="get">
+
+
+        </div>
+      </form>
+    </section>
+
+    <footer class="foot">
+      <p>CareConnect Prototype • Form</p>
+    </footer>
+  </main>
+
+</body>
+</html>
